@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artistick — Gizlilik Politikası</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65; color: #1a1a1f; background: #fafafc;
+    max-width: 760px; margin: 0 auto; padding: 32px 22px 80px;
+  }
+  h1 { font-size: 28px; margin-bottom: 4px; letter-spacing: -0.5px; }
+  h2 { font-size: 19px; margin-top: 34px; letter-spacing: -0.3px; }
+  .meta { color: #6b6b76; font-size: 14px; margin-bottom: 28px; }
+  p, li { font-size: 15.5px; color: #2a2a31; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: #5b54e8; }
+  strong { color: #15151b; }
+  .note { background: #f0eefe; border: 1px solid #e0dcfb; border-radius: 12px; padding: 14px 16px; font-size: 14.5px; }
+  hr { border: none; border-top: 1px solid #e6e6ec; margin: 30px 0; }
+  footer { margin-top: 40px; color: #8a8a94; font-size: 13px; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6ee; background: #131318; }
+    p, li { color: #c4c4d0; }
+    h1, strong { color: #fff; }
+    .meta, footer { color: #8a8a98; }
+    .note { background: #1d1b2e; border-color: #322e52; }
+    hr { border-top-color: #2a2a33; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Gizlilik Politikası</h1>
+<p class="meta">Artistick &middot; Yürürlük tarihi: 30 Haziran 2026</p>
+
+<p>Bu Gizlilik Politikası, <strong>Artistick</strong> mobil uygulamasını ("Uygulama") kullandığınızda kişisel verilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar. Uygulama, yüklediğiniz fotoğraflardan yapay zekâ ile çıkartma (sticker) üreten bir hizmettir ve Mehmet Ali Aksoy (İstanbul, Türkiye) tarafından işletilmektedir.</p>
+
+<p>Uygulamayı kullanarak bu politikada açıklanan uygulamaları kabul etmiş olursunuz.</p>
+
+<h2>1. Topladığımız Veriler</h2>
+<ul>
+  <li><strong>Yüklediğiniz fotoğraflar:</strong> Sticker üretmek için yüklediğiniz kişi veya evcil hayvan fotoğrafları. Bu fotoğraflar yalnızca sticker üretimi amacıyla geçici olarak işlenir.</li>
+  <li><strong>Hesap bilgileri:</strong> Uygulama varsayılan olarak sizi anonim bir misafir hesabıyla tanır. Apple veya Google ile giriş yaparak kalıcı hesap oluşturmayı seçerseniz, ilgili sağlayıcıdan e-posta adresiniz ve temel hesap tanımlayıcınız alınır.</li>
+  <li><strong>Satın alma bilgileri:</strong> Token (kredi) satın aldığınızda, satın alma App Store / Google Play ve RevenueCat üzerinden gerçekleşir. <strong>Kredi kartı veya ödeme bilgilerinizi görmeyiz ve saklamayız.</strong> Yalnızca hangi ürünün alındığı ve işlem kimliği gibi bilgileri, hesabınıza token tanımlamak için işleriz.</li>
+  <li><strong>Üretilen sticker'lar:</strong> Oluşturduğunuz sticker paketleri hesabınıza bağlı olarak saklanır.</li>
+  <li><strong>Teknik veriler:</strong> Uygulamanın çalışması için gereken sınırlı teknik bilgiler (oturum kimliği, dil tercihi, hata kayıtları gibi).</li>
+</ul>
+
+<h2>2. Verileri Nasıl Kullanırız</h2>
+<ul>
+  <li>Yüklediğiniz fotoğraflardan sticker üretmek,</li>
+  <li>Hesabınızı ve token bakiyenizi yönetmek,</li>
+  <li>Satın almaları doğrulamak ve token tanımlamak,</li>
+  <li>Uygunsuz içeriği engellemek amacıyla yüklenen görselleri otomatik olarak denetlemek,</li>
+  <li>Uygulamanın güvenliğini ve çalışmasını sağlamak.</li>
+</ul>
+<p>Verilerinizi reklam amacıyla kullanmaz, üçüncü taraflara <strong>satmayız</strong>.</p>
+
+<h2>3. Fotoğraflarınızın İşlenmesi ve Silinmesi</h2>
+<p>Yüklediğiniz fotoğraflar güvenli bulut depolamada (Cloudflare R2) geçici olarak tutulur ve sticker üretimi için yapay zekâ servislerine (Google Gemini) gönderilir. <strong>Sticker paketiniz üretildikten hemen sonra, yüklediğiniz orijinal fotoğraflar sunucularımızdan otomatik olarak silinir.</strong> Fotoğraflarınız yapay zekâ modellerini eğitmek için kullanılmaz.</p>
+
+<h2>4. Üçüncü Taraf Hizmet Sağlayıcılar</h2>
+<p>Hizmeti sunabilmek için aşağıdaki güvenilir altyapı sağlayıcılarını (veri işleyenleri) kullanırız:</p>
+<ul>
+  <li><strong>Supabase</strong> — kimlik doğrulama, veritabanı ve hesap yönetimi</li>
+  <li><strong>Cloudflare R2</strong> — görsel depolama</li>
+  <li><strong>Google (Gemini)</strong> — yapay zekâ ile görsel üretimi ve içerik denetimi</li>
+  <li><strong>fal.ai</strong> — görsel arka plan işleme</li>
+  <li><strong>RevenueCat, Apple App Store, Google Play</strong> — satın alma yönetimi ve doğrulama</li>
+</ul>
+<p>Bu sağlayıcılar verilerinizi yalnızca bizim adımıza, hizmeti sunmak için işler.</p>
+
+<h2>5. Veri Saklama Süreleri</h2>
+<ul>
+  <li><strong>Yüklenen fotoğraflar:</strong> Üretim tamamlanır tamamlanmaz silinir.</li>
+  <li><strong>Üretilen sticker'lar ve hesap verileri:</strong> Hesabınızı silene kadar saklanır.</li>
+</ul>
+
+<h2>6. Güvenlik</h2>
+<p>Verileriniz aktarım sırasında şifreleme (HTTPS) ile korunur ve erişim, satır düzeyinde güvenlik kuralları (RLS) ile sınırlandırılır. Hiçbir sistem %100 güvenli olmasa da, verilerinizi korumak için makul teknik ve idari önlemler alırız.</p>
+
+<h2>7. Çocukların Gizliliği</h2>
+<p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek bu yaş grubundan veri toplamayız. Bir çocuğun fotoğrafını yüklerseniz, bunu yapmaya yetkili olduğunuzu (ör. ebeveyn/veli olduğunuzu) beyan etmiş olursunuz.</p>
+
+<h2>8. Haklarınız</h2>
+<p>Kişisel verilerinize erişme, düzeltme veya silme hakkına sahipsiniz. Hesabınızı ve ilişkili tüm verilerinizi Uygulama içindeki <em>Hesabı Sil</em> seçeneğiyle kalıcı olarak silebilirsiniz. Ayrıca aşağıdaki e-posta üzerinden bizimle iletişime geçebilirsiniz.</p>
+
+<h2>9. Uluslararası Veri Aktarımı</h2>
+<p>Hizmet sağlayıcılarımızın sunucuları Türkiye dışında bulunabilir. Uygulamayı kullanarak verilerinizin bu hizmetlerin bulunduğu ülkelerde işlenmesine onay vermiş olursunuz.</p>
+
+<h2>10. Değişiklikler</h2>
+<p>Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişikliklerde yürürlük tarihini güncelleriz ve gerektiğinde Uygulama üzerinden bilgilendirme yaparız.</p>
+
+<h2>11. İletişim</h2>
+<p>Gizlilikle ilgili sorularınız için: <a href="mailto:destek@artistick.app">destek@artistick.app</a></p>
+
+<hr>
+<footer>
+  &copy; 2026 Artistick — Mehmet Ali Aksoy. Tüm hakları saklıdır.<br>
+  <a href="terms.html">Kullanım Koşulları</a>
+</footer>
+
+</body>
+</html>
